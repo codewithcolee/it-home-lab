@@ -1,16 +1,15 @@
-# IT Home Lab
+# IT Home Lab Portfolio
 
-A hands-on lab where I practice IT support and networking skills.
+I use a Windows virtual machine to practice troubleshooting
+and document how I work through common IT support tasks.
 
-## Setup
-- Host PC: self-built, 32 GB RAM
-- Virtualization: VirtualBox
-- VM: Windows 11 (8 GB RAM, 2 CPUs, 80 GB disk, NAT networking)
+## Lab 001 | Windows Network Diagnostics
 
-## What I'm Learning
-- Networking fundamentals
-- Windows troubleshooting
-- CompTIA Network+ topics
+**Goal:** Check the network configuration of my Windows VM.
 
-## Lab Log
-- 10/11/2026: Set up Windows 11 VM in VirtualBox
+**What I did:** Ran `ipconfig /all` and reviewed the active
+network adapter, IP address, default gateway, and DNS settings.
+
+**What I verified:** Successfully executed ipconfig /all and verified that all intended local network settings were correct.
+DNS functionality and communication between virtual machines will be verified in future labs.
+
