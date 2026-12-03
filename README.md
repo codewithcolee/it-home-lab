@@ -75,3 +75,67 @@ I also gained practical experience using PowerShell to troubleshoot DNS queries,
 - PowerShell diagnostics
 - Network configuration
 - Technical documentation
+
+---
+
+## Lab 003 | Active Directory – Identity & Access Management
+
+**Status:** Completed — December 2, 2026
+
+**Goal:** Implement centralized identity management and departmental security group assignments within a simulated corporate Active Directory environment.
+
+### Environment
+
+- Windows Server 2025
+- Oracle VirtualBox
+- Domain Controller: DC01
+- Domain: corp.example.test
+- Active Directory Users and Computers
+- Windows PowerShell
+
+### What I Did
+
+- Created departmental Organizational Units (OUs).
+- Provisioned three employee domain accounts.
+- Configured initial password settings.
+- Created departmental security groups.
+- Assigned users to groups based on departmental responsibilities.
+- Conducted a group membership access review.
+- Verified group memberships using PowerShell.
+
+### Identity Management Structure
+
+| Department | Username | Security Group |
+|---|---|---|
+| IT | jwilliams | SG-IT |
+| Human Resources | tmorgan | SG-HR |
+| Finance | acarter | SG-Finance |
+
+### PowerShell Commands
+
+- `Get-ADGroupMember -Identity "SG-IT"`
+- `Get-ADGroupMember -Identity "SG-HR"`
+- `Get-ADGroupMember -Identity "SG-Finance"`
+
+### Security Concepts
+
+- Identity and Access Management (IAM)
+- Role-Based Access Control (RBAC)
+- Principle of Least Privilege
+- Account Provisioning
+- Access Reviews
+- Privilege Creep Prevention
+
+### What I Verified
+
+Successfully confirmed that all three departmental security groups contained their intended employee accounts using Active Directory Users and Computers and PowerShell.
+
+Resource-level access enforcement will be tested in a subsequent lab.
+
+### What I Learned
+
+I learned how to centrally manage employee identities, organize directory objects, and assign security group memberships based on job responsibilities. I also gained practical experience reviewing group memberships and using PowerShell to verify identity management configurations.
+
+### Evidence of Completion
+
+[View Lab 003 Screenshots](screenshots/lab-003/README.md)
