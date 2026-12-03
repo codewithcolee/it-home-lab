@@ -136,6 +136,3 @@ Resource-level access enforcement will be tested in a subsequent lab.
 
 I learned how to centrally manage employee identities, organize directory objects, and assign security group memberships based on job responsibilities. I also gained practical experience reviewing group memberships and using PowerShell to verify identity management configurations.
 
-### Evidence of Completion
-
-[View Lab 003 Screenshots](screenshots/lab-003/README.md)
